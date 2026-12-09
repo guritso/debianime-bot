@@ -10,6 +10,9 @@
     "dotenv": "^18.0.5",
     "rss-parser": "^3.13.0"
   },
+  "resolutions": {
+    "undici": "^6.26.0"
+  },
   "scripts": {
     "start": "node --no-warnings index.js"
   },
